@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Knowledge Graph",
+  "description": "An AI-powered Knowledge Graph system for Product Managers using Google Gemini to extract entities and discover relationships.",
+  "requestFramePermissions": []
+}
