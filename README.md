@@ -1,7 +1,7 @@
 
 # Gemini Knowledge Graph
 
-An AI-powered Knowledge Graph system designed for Product Managers and System Architects. This application uses **Google Gemini 2.5 Flash** to transform unstructured thoughts, research, and ideas into a structured, interconnected visual graph.
+An AI-powered Knowledge Graph system designed for Product Managers and System Architects. This application uses **Google Gemini 3 Pro (preview)** to transform unstructured thoughts, research, and ideas into a structured, interconnected visual graph.
 
 It helps users uncover hidden relationships, identify knowledge gaps, and accelerate product discovery through visualization and AI-driven insights.
 
